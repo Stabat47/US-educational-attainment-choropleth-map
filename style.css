@@ -1,0 +1,79 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+h1#title {
+  margin: 20px auto;
+  font-size: 2rem;
+}
+
+p#description {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+#map-container {
+  position: relative;
+  width: 95%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.county {
+  stroke: #fff;
+  stroke-width: 0.5;
+  transition: fill 0.2s;
+}
+
+.county:hover {
+  stroke: #333;
+  stroke-width: 1.2;
+  cursor: pointer;
+}
+
+#tooltip {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  pointer-events: none;
+  font-size: 14px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+#legend {
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  h1#title { font-size: 1.5rem; }
+  p#description { font-size: 0.9rem; }
+
+    #map-container { width: 100%; } 
+    svg { height: auto; }
+    #tooltip { font-size: 12px; padding: 6px 10px; }
+    #legend { font-size: 10px; }
+    h1#title { font-size: 1.5rem; }
+    p#description { font-size: 0.9rem; }
+}
+
+@media (max-width: 480px) {
+  h1#title { font-size: 1.2rem; }
+  p#description { font-size: 0.8rem; }
+  #tooltip { font-size: 10px; padding: 5px 8px; }
+  #legend { font-size: 9px; }
+}
